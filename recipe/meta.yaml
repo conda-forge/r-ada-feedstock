@@ -3,7 +3,7 @@
 
 package:
   name: r-ada
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f8884181dbbed3eb2edb5d146af00b5892eaf3ebda6c0068d45c73ded8c2238d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
